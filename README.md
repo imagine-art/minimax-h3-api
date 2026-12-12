@@ -51,11 +51,11 @@ A paper boat sails down a rain-flooded city street at night, neon reflections ri
 
 ## MiniMax H3 examples
 
-Real MiniMax H3 clips with the exact prompts that made them. Click a frame to watch with sound, copy the prompt, or run it on ImagineArt.
+Real MiniMax H3 clips with the exact prompts that made them. Click a clip to watch with sound, copy the prompt, or run it on ImagineArt.
 
 ### Cinematic · 5 s
 
-<a href="./assets/clips/hero.mp4"><img src="./assets/frames/hero.jpg" width="640" alt="MiniMax H3 hero example start frame"></a>
+<a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="MiniMax H3 hero example clip, silent preview"></a>
 
 Video prompt (`minimax-h3`, 5 s, 768P):
 
@@ -74,7 +74,7 @@ Over-the-shoulder shot of one astronaut in a white suit stepping down from a sin
 
 ### Stereo sound · 5 s
 
-<a href="./assets/clips/stereo.mp4"><img src="./assets/frames/stereo.jpg" width="640" alt="MiniMax H3 stereo example start frame"></a>
+<a href="./assets/clips/stereo.mp4"><img src="./assets/previews/stereo.gif" width="640" alt="MiniMax H3 stereo example clip, silent preview"></a>
 
 Video prompt (`minimax-h3`, 5 s, 768P):
 
@@ -93,7 +93,7 @@ A jazz trio playing in a small smoky club, drums in the foreground on the left, 
 
 ### Nature · 5 s
 
-<a href="./assets/clips/nature.mp4"><img src="./assets/frames/nature.jpg" width="640" alt="MiniMax H3 nature example start frame"></a>
+<a href="./assets/clips/nature.mp4"><img src="./assets/previews/nature.gif" width="640" alt="MiniMax H3 nature example clip, silent preview"></a>
 
 Video prompt (`minimax-h3`, 5 s, 768P):
 
@@ -112,7 +112,7 @@ A dark forest meadow at dusk with the first fireflies glowing above the grass, a
 
 ### Living painting · 5 s
 
-<a href="./assets/clips/painting.mp4"><img src="./assets/frames/painting.jpg" width="640" alt="MiniMax H3 painting example start frame"></a>
+<a href="./assets/clips/painting.mp4"><img src="./assets/previews/painting.gif" width="640" alt="MiniMax H3 painting example clip, silent preview"></a>
 
 Video prompt (`minimax-h3`, 5 s, 768P):
 
